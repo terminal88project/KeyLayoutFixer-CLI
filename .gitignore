@@ -1,0 +1,33 @@
+# Generated files
+config.ini
+history.txt
+history_*.csv
+keylayout.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# AutoHotkey
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary
+*.tmp
+*.bak
+~*
+
+# Logs
+*.log
